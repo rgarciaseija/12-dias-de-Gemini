@@ -2,6 +2,8 @@
 
 Aplicación web festiva desarrollada con **Next.js 15**, **Gemini (Vertex AI)** y **Google Cloud Firestore** donde cualquier persona puede escribirle una carta a Santa Claus y recibir al instante una postal personalizada de **Chef Santa** desde el Polo Norte, además de explorar las cartas recientes de otros visitantes.
 
+**[🎄 Probar la demo en vivo](https://correspondencia-santa-150272015099.us-central1.run.app)** · **[💻 Ver código en GitHub](https://github.com/rgarciaseija/12-dias-de-Gemini)**
+
 ## Características principales
 
 - **Formulario de envío interactivo:** Campos obligatorios para `nombre`, `ciudad` y `carta` (con contador en tiempo real y límite de **500 caracteres**), chips de sugerencias rápidas y validación tanto en cliente como en servidor.
@@ -101,6 +103,10 @@ docker push gcr.io/<PROJECT_ID>/correspondencia-santa
 gcloud run deploy correspondencia-santa \
   --image gcr.io/<PROJECT_ID>/correspondencia-santa \
   --region us-central1 \
+
+## Licencia
+Este proyecto está bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE) para más detalles.
+  
   --platform managed \
   --allow-unauthenticated
 ```
