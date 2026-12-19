@@ -103,10 +103,9 @@ docker push gcr.io/<PROJECT_ID>/correspondencia-santa
 gcloud run deploy correspondencia-santa \
   --image gcr.io/<PROJECT_ID>/correspondencia-santa \
   --region us-central1 \
-
-## Licencia
-Este proyecto está bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE) para más detalles.
-  
   --platform managed \
   --allow-unauthenticated
 ```
+
+## Licencia
+Este proyecto está bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE) para más detalles.
